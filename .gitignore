@@ -1,0 +1,73 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual Environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Poetry
+.poetry/
+
+# PyInstaller
+*.spec
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest
+.cache/
+.pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+# Optional: ignore notebook output checkpoints
+**/.ipynb_checkpoints/*
+
+# JupyterLab/Notebook config
+.jupyter/
+.jupyterlab/
+lab/
+tmp/
+
+# VS Code + JetBrains
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# Database / Large data
+data/
+*.sqlite*
+*.db
+
+# System + OS files
+.DS_Store
+Thumbs.db
+
+# Python tooling
+.coverage
+.tox/
+.hypothesis/
+.pytest_cache/
+
+# Environments backup folders
+conda-meta/
