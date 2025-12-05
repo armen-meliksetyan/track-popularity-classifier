@@ -55,7 +55,6 @@ tmp/
 logs/
 
 # Database / Large data
-data/
 *.sqlite*
 *.db
 
